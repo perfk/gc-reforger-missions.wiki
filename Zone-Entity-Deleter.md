@@ -7,14 +7,15 @@ If you don't see the Create list, check if it's selected under "Window".
 ![image](https://github.com/user-attachments/assets/998d0b26-e0d9-4caa-b22b-fa07f3413b8d)
 ![image](https://github.com/user-attachments/assets/40fddf68-3a8e-4d85-a2f7-b45893891a05)
 
-Confiration:
+# Configuration
 * The only adjustable property is the radius for object removal.
-Note: Some prefabs have large bounding boxes and may be removed even if they appear fine in the editor.
+* Note: Some prefabs have large bounding boxes and may be removed even if they appear fine in the editor.
 You may need to experiment with the radius or use the "PK_EntityProtectorComponent".
 
 # Adding Protector Component
 To prevent specific prefabs from being removed:
-Add the "PK_EntityProtectorComponent" to the prefab.
+
+* Add the "PK_EntityProtectorComponent" to the prefab.
 
 ![Example 1](https://github.com/user-attachmene 2](https://github.com/user Protecting Prefabs from Deletion
 
