@@ -1,5 +1,3 @@
-The 
-
 The Entity Deleter can be added to your mission by dragging the "PK_EnityDeleter" object into the gameworld.
 Ensure you are on the "Create" list, and not the "Hirearchy". If you don't have the Create list, check if it's selected under "window"
 ![image](https://github.com/user-attachments/assets/547857f7-caf8-470e-9f6e-06baa5bc2caa)
