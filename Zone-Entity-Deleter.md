@@ -13,4 +13,8 @@ Currently the only property that can be changed is the radius the game will remo
 
 ![image](https://github.com/user-attachments/assets/40fddf68-3a8e-4d85-a2f7-b45893891a05)
 
+Now, if you have prebabs you don't want to have removed, you can add the "PK_EntityProtectorComponent" to the prefab
 ![image](https://github.com/user-attachments/assets/9279ebf8-b556-486b-b772-568ad2ac076b)
+
+![image](https://github.com/user-attachments/assets/f14a53fc-47e6-4080-9c2c-3d70a491e6c4)
+
