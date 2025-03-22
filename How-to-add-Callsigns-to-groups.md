@@ -64,7 +64,7 @@ The order on the slotting list is also based on the PS_GroupCallsignAssigner.
 
 ![image](https://github.com/user-attachments/assets/7205c0ff-1650-4c60-8b8c-152f3f79959d)
 
-> Only the "A 1'2" will be visiable when you look at another player inside the mission.
+> Only the "A 1'2" will be visible when you look at another player inside the mission.
 
 
 
