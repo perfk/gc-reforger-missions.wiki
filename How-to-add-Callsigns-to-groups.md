@@ -36,13 +36,40 @@ Open the Callsign Info category
 ![image](https://github.com/user-attachments/assets/01196f04-c9be-4ee6-9a00-4883d08853ec)
 
 Looking at the Callsign info, we have 3 cateogries
-- 
+- Company Names
+- Platoon Names
+- Squad Names
+
+> Each of these lists start at 0
+
 ![image](https://github.com/user-attachments/assets/3f5c7ba4-5072-418a-88fc-ed8707c8577a)
 
+We also need to look at the Callsign Group and Character Format.
+
+%1 is from Company Names, #2 is from Platoon Names and #3 is from Squad Names
+
+![image](https://github.com/user-attachments/assets/7815587c-7b96-490d-94f6-ac1cf7dc67bc)
+
+Now we can understand that this group would be named "A 1'2"
+> If you expected the last 2 to be a 1, remember each list starts from 0. So 0 would be 6, and 2 is 2.
+
+![image](https://github.com/user-attachments/assets/e05f4c81-af59-473f-a75f-9f1b4a5d365f)
 
 
 
-Example
+# The order
+The order on the slotting list is also based on the PS_GroupCallsignAssigner.
+
+# Putting it all togeather
+
+![image](https://github.com/user-attachments/assets/7205c0ff-1650-4c60-8b8c-152f3f79959d)
+
+> Only the "A 1'2" will be visiable when you look at another player inside the mission.
+
+
+
+
+# Example
 ![image](https://github.com/user-attachments/assets/89de40c2-d375-4bec-8685-e60bfa11224a)
 
 
