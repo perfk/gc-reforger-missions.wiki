@@ -1,7 +1,7 @@
 # Custom Name and the FactionManager
-The easiest way to understand it is the Custom Name is for the Lobby Screen, and the FactionManager is for ingame identification.
+The easiest way to grasp this is that the Custom Name is used on the Lobby Screen, while the FactionManager is used for in-game identification. 
 
-It's recomended to set your mission up so the Custom name describes the group, and the FactionManager shows the "call-sign"
+It's recommended to set up your mission so that the Custom Name describes the group and the FactionManager displays the "call-sign"
 
 # How to add Callsigns to groups
 
