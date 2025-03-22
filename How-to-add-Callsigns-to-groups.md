@@ -40,7 +40,7 @@ Looking at the Callsign info, we have 3 cateogries
 - Platoon Names
 - Squad Names
 
-> Each of these lists start at 0
+Each of these lists start at 0 and will corrospond to their namesake in the PS_GroupCallsignAssigner
 
 ![image](https://github.com/user-attachments/assets/3f5c7ba4-5072-418a-88fc-ed8707c8577a)
 
