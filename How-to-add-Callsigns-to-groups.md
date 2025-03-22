@@ -7,7 +7,7 @@ It's recommended to set up your mission so that the Custom Name describes the gr
 
 1. Locate the group, and navigate to it's properties. Here you can set the Custom Name in the "Reforger Lobby" Category.
 
-![image](https://github.com/user-attachments/assets/16cee5e8-9d1f-4be5-a514-04105110d487)
+![image](https://github.com/user-attachments/assets/cba408a0-f1a1-4676-b431-b663fbcfc6e9)
 
 2. Add the "PS_GroupCallsignAssigner" component to the group. Leave this for now. Just know that each of your groups should have this.
 
