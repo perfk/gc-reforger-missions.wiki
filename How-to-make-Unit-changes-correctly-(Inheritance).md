@@ -20,16 +20,26 @@ If you Inherit, a "reference" is created that you can have local. It will only c
 You can only Inherit from modpacks where you have the "soruce files" locally.
 
 1. Fork https://github.com/Global-Conflicts-ArmA/gc-reforger-units/fork to your local Github account.
+
 2. Clone the repository to your computer
+
 ![image](https://github.com/user-attachments/assets/41087a5b-4280-4aba-8ae6-e9ef3d66ad0a)
+
 3. Open Reforger Tools, in the launcher click "Add project" and "Add Exsting Project"
+
 ![image](https://github.com/user-attachments/assets/531ca73c-8d92-49b2-b2ff-3e406689008f)
+
 4. Navigate to the addon.gproj file where you cloned the github repository to.
+
 ![image](https://github.com/user-attachments/assets/6376e229-19b1-49a0-bb8b-38882d4a2f99)
+
 5. Add "Global Conflicts Units" to the "Global Conflicts Missions" project by right clicking on "Global Conflicts Missions" and selecting "Open with Addons"
+
 ![image](https://github.com/user-attachments/assets/4d15a844-5198-4dc3-8311-dc94ea4bbd01)
 6. Tick "Global Conflicts Missions", there will be two options. If you mouse over them, they will show the location on your drive. Tick the you cloned.
+
 ![image](https://github.com/user-attachments/assets/23c9ea59-8621-465a-8efe-2778e82eabfb)
+
 7. Now open the "Global Conflicts Missions" project, and it the "Inherit" should now be avaible for prefabs in the "Global Conflicts Units" list
 
 
