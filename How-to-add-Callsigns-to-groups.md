@@ -29,11 +29,15 @@ In this example am i using "Army_1980_Rifles", that are in the US faction.
 
 ![image](https://github.com/user-attachments/assets/3f15e7df-5817-4912-b6e9-ada46e60fe41)
 
-So i will look for the SCR_Factions that for the US faction as defined in the "Faction Key"
+So i will look for the SCR_Factions that for the US faction as defined in the "Faction Key".
+
 Open the Callsign Info category
 
 ![image](https://github.com/user-attachments/assets/01196f04-c9be-4ee6-9a00-4883d08853ec)
 
+Looking at the Callsign info, we have 3 cateogries
+- 
+![image](https://github.com/user-attachments/assets/3f5c7ba4-5072-418a-88fc-ed8707c8577a)
 
 
 
