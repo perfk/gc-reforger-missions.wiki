@@ -17,7 +17,7 @@ Always follow what is stated in the mission brefing. This is simply an overview 
 
 ## British
 
-- Company Headquarters
--- Sunray - Company Commander [Ref: https://en.wikipedia.org/wiki/Sunray]
--- Sunray Minor - Second-in-command [Ref: https://en.wikipedia.org/wiki/Sunray]
+`- Company Headquarters`
+`-- Sunray - Company Commander [Ref: https://en.wikipedia.org/wiki/Sunray]`
+`-- Sunray Minor - Second-in-command [Ref: https://en.wikipedia.org/wiki/Sunray]`
 
