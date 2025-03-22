@@ -10,16 +10,3 @@
 
 
 
-# Faction Call-signs
-Always follow what is stated in the mission brefing. This is simply an overview to attempt to standardise it accros all mission makers.
-
-## US Army
-
-## British Forces ~1989
-
-```
-- Company Headquarters
--- Sunray - Company Commander [Ref: https://en.wikipedia.org/wiki/Sunray]
--- Sunray Minor - Second-in-command [Ref: https://en.wikipedia.org/wiki/Sunray]
-```
-
