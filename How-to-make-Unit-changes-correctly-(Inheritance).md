@@ -42,12 +42,21 @@ You can only Inherit from modpacks where you have the "soruce files" locally.
 
 7. Now open the "Global Conflicts Missions" project, and it the "Inherit" should now be avaible for prefabs in the "Global Conflicts Units" list
 
+![image](https://github.com/user-attachments/assets/c186f0af-4a0d-4a48-ae6d-6f19d1421985)
+
+# Examples
+
+## How to change the name of a Character on the Lobby Screen
+
+1. Locate the Prefab in the Resource Browser
+2. Inherit and move to "GlobalConflictsMissions/worlds/[YourName]/[MissionName]/Prefabs/Groups or Characters"
+3. From the Resource Browser drag out the prefab that you moved.
+4. Locate "SCR_EditableGroupComponent" and the "Name" option under "Visualization"
+5. Rename as you wish
+6. Find the group and replace Unit Prefab slots with your version
+
+Se video example: https://youtu.be/SmQQiXAvje8
 
 
 
 
-![image](https://github.com/user-attachments/assets/c8ac7149-924e-4f69-a61a-e763e2ebc031)
-
-
-
-Global Conflicts maintain a list of Unit compositions in https://github.com/Global-Conflicts-ArmA/gc-reforger-units.
