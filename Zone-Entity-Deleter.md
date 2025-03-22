@@ -17,8 +17,6 @@ To prevent specific prefabs from being removed:
 
 * Add the "PK_EntityProtectorComponent" to the prefab.
 
-![Example 1](https://github.com/user-attachmene 2](https://github.com/user Protecting Prefabs from Deletion
-
 If your prefab contains other prefabs, add the component to all of them.
 
 Currently, it's not possible to add components to multiple prefabs simultaneously.
