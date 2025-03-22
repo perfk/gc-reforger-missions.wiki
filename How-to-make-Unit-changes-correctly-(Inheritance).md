@@ -52,11 +52,23 @@ You can only Inherit from modpacks where you have the "soruce files" locally.
 2. Inherit and move to "GlobalConflictsMissions/worlds/[YourName]/[MissionName]/Prefabs/Groups or Characters"
 3. From the Resource Browser drag out the prefab that you moved.
 4. Locate "SCR_EditableGroupComponent" and the "Name" option under "Visualization"
-5. Rename as you wish
-6. Find the group and replace Unit Prefab slots with your version
+5. Make changes as you want and click "Apply to Prefab"
+6. Remove the prefab you dragged into the world.
+7. Find the group and replace Unit Prefab slots with your version
 
 Se video example: https://youtu.be/SmQQiXAvje8
 
+## How to add extra gear to Character
+
+1. Locate the Prefab in the Resource Browser
+2. Inherit and move to "GlobalConflictsMissions/worlds/[YourName]/[MissionName]/Prefabs/Groups or Characters"
+3. From the Resource Browser drag the prefab that you moved.
+4. Locate "SCR_InventoryStorageManagerComponent" 
+5. Make changes as you want and click "Apply to Prefab".
+6. Remove the prefab you dragged into the world.
+7. Find the group and replace Unit Prefab slots with your version
+
+Se video example: https://youtu.be/TDT9tQRr4YA
 
 
 
