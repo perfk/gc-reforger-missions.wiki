@@ -18,6 +18,7 @@ If you Inherit, a "reference" is created that you can have local. It will only c
 
 # How to enable "Inherit"
 You can only Inherit from modpacks where you have the "soruce files" locally.
+> This statement may not be 100% true. The main takeawy is if you don't have the Inherit option. The below should add it, if you already have the Inherit option. you can skip this. Just double check that any changes you make are only in the "GlobalConflictsMissions" repository
 
 1. Fork https://github.com/Global-Conflicts-ArmA/gc-reforger-units/fork to your local Github account.
 
