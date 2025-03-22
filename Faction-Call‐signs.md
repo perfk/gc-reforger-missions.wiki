@@ -1,0 +1,75 @@
+> Always follow what is stated in the mission brefing. This is simply an overview to attempt to standardise it accros all mission makers.
+
+## US Army
+
+```
+Company Headquarters
+- Commander - 0'6
+- Sergeant - 0'7
+- Radio Telephone Operator - 0'6 Romeo
+
+1st Platoon Headquarters
+- Commander - 1'6
+- Sergeant - 1'7
+- Radio Telephone Operator - 1'6 Romeo
+1st Platoon 1st Squad
+- Squad Leader - 1'1
+- Alpha Team Leader - 1'1 Alpha
+- Bravo Team Leader - 1'1 Bravo
+- Charlie Team Leader - 1'1 Charlie
+1st Platoon 2nd Squad
+- Squad Leader - 1'2
+- Alpha Team Leader - 1'2 Alpha
+- Bravo Team Leader - 1'2 Bravo
+- Charlie Team Leader - 1'2 Charlie
+1st Platoon 3rd Squad
+- Squad Leader - 1'3
+- Alpha Team Leader - 1'3 Alpha
+- Bravo Team Leader - 1'3 Bravo
+- Charlie Team Leader - 1'3 Charlie
+1st Platoon Weapons Squad
+- Squad Leader - 1'4
+- Alpha Team Leader - 1'4 Alpha
+- Bravo Team Leader - 1'4 Bravo
+- Charlie Team Leader - 1'4 Charlie
+
+2nd Platoon Headquarters
+- Commander - 2'6
+- Sergeant - 2'7
+- Radio Telephone Operator - 2'6 Romeo
+
+2nd Platoon 1st Squad
+- Squad Leader - 2'1
+- Alpha Team Leader - 2'1 Alpha
+- Bravo Team Leader - 2'1 Bravo
+- Charlie Team Leader - 2'1 Charlie
+2nd Platoon 2nd Squad
+- Squad Leader - 2'2
+- Alpha Team Leader - 2'2 Alpha
+- Bravo Team Leader - 2'2 Bravo
+- Charlie Team Leader - 2'2 Charlie
+2nd Platoon 3rd Squad
+- Squad Leader - 2'3
+- Alpha Team Leader - 2'3 Alpha
+- Bravo Team Leader - 2'3 Bravo
+- Charlie Team Leader - 2'3 Charlie
+2nd Platoon Weapons Squad
+- Squad Leader - 2'4
+- Alpha Team Leader - 2'4 Alpha
+- Bravo Team Leader - 2'4 Bravo
+- Charlie Team Leader - 2'4 Charlie
+```
+
+
+
+
+Sources: Went through old missions from SRV1 and this was the general standard. Please let me know if you have actual references
+
+## British Forces ~1989
+
+```
+- Company Headquarters
+-- Sunray - Company Commander
+-- Sunray Minor - Second-in-command
+```
+Soruces: I made them up
