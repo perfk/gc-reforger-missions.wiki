@@ -14,6 +14,7 @@ It's recommended to set up your mission so that the Custom Name describes the gr
 ![image](https://github.com/user-attachments/assets/f81f6aaa-ca5f-4720-9533-6f5b4b9b3d56)
 
 3. Locate the FactionManager and understand the property setup
+
  Note that sometimes the FactionManager is not named "FactionManager_Editor_1", sometimes it's some odd uuid like "648E5A614DD6F9A7". But you can always find it by the class "SCR_FactionManager"
 
 ![image](https://github.com/user-attachments/assets/372c7e02-6f02-4199-b932-38db0db3a99c)
