@@ -23,7 +23,7 @@ Currently the Reforger Lobby suppports 13 factions out of the box. (Please note 
 
 ![image](https://github.com/user-attachments/assets/85213abb-b53e-46e9-9d39-2158eceba250)
 
-Currently most of our factions are already added, just open each of the SCR_Faction and find the on your group is currently in. 
+Currently most of our factions are already added, just open each of the SCR_Faction and find the one your group is currently in. 
 > note that some groups like the "Rangers_2019 " are in RHS_USAF, even though their prefab name is "US". So always check the groups faction. (note while this can be changed, it's much easier to just run with it's current faction.)
 
 In this example am i using "Army_1980_Rifles", that are in the US faction.
