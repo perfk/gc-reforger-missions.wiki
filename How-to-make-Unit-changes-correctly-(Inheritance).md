@@ -52,7 +52,7 @@ You can only Inherit from modpacks where you have the "soruce files" locally.
 1. Locate the Prefab in the Resource Browser
 2. Inherit and move to "GlobalConflictsMissions/worlds/[YourName]/[MissionName]/Prefabs/Groups or Characters"
 3. From the Resource Browser drag out the prefab that you moved.
-4. Locate "SCR_EditableGroupComponent" and the "Name" option under "Visualization"
+4. Locate "SCR_EditableGroupComponent" or "SCR_EditableCharacterComponent" and the "Name" option under "Visualization"
 5. Make changes as you want and click "Apply to Prefab"
 6. Remove the prefab you dragged into the world.
 7. Find the group and replace Unit Prefab slots with your version
