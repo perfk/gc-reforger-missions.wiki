@@ -1,1 +1,1 @@
-Welcome to the gc-reforger-missions wiki!
+I intend to move all of this to the GC wiki/guides when it becomes available
