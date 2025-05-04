@@ -8,7 +8,8 @@ to this:
 1. Adjust the Camera’s Far Plane
 On the top left side of the world editor viewport , click on "Camera".
 
-![image](https://github.com/user-attachments/assets/ca7612a4-7405-4864-b2e6-62fef0930347)
+![image](https://github.com/user-attachments/assets/0c1718f4-3331-4077-aa55-411a5c8fd3f2)
+
 
 Plane Distance:
 Find the Far Plane slider and drag it to the right to increase the viewing distance.
