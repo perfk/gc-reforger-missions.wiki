@@ -5,7 +5,7 @@ https://www.battleorder.org/military-organization
 ## US Army Bradly company
 
 ![image](https://github.com/user-attachments/assets/cb46acb5-d1d5-4f59-8634-eb4c16aa7a31)
-
+https://drive.google.com/file/d/19LOvG0T6uMYPrB0BZK0pybJcGycYclyx/view
 
 ## US Army
 
