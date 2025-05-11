@@ -2,6 +2,18 @@
 
 https://www.battleorder.org/military-organization
 
+https://drive.google.com/file/d/1PiTuj8nb3kfQxS182TSYhyI_4rUdLTS8/view
+1st Coy:
+1 A
+11
+11A
+11B
+11C
+12
+12A
+12B
+etc
+
 ## US Army Bradly company
 
 ![image](https://github.com/user-attachments/assets/cb46acb5-d1d5-4f59-8634-eb4c16aa7a31)
