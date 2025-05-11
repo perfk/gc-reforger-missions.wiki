@@ -1,5 +1,12 @@
 > Always follow what is stated in the mission brefing. This is simply an overview to attempt to standardise it accros all mission makers.
 
+https://www.battleorder.org/military-organization
+
+## US Army Bradly company
+
+![image](https://github.com/user-attachments/assets/cb46acb5-d1d5-4f59-8634-eb4c16aa7a31)
+
+
 ## US Army
 
 ```
