@@ -6,6 +6,7 @@
 5. Add your forked repo to gitkraken (https://help.gitkraken.com/gitkraken-desktop/fork/)
 
 Optional:
+
 6. Create a branch of your Master, name it the same as your mission. This makes it easy to work on multiple missions at the same time or put a mission idea on ice until you want to come back to it.
 
 You should now be able to see any changes made to the GC repo, so you can easily rebase it onto your fork. (the alternative to this is to go to the github website and click the sync button)
