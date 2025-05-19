@@ -97,3 +97,14 @@ Soruces: I made them up
 
 # Russian
 https://www.youtube.com/watch?v=vD6jo_CnSPw
+
+## ~2015
+![image](https://github.com/user-attachments/assets/59ccdc92-316d-4fa7-aa96-202820bf2897)
+
+Note the last sq would only have 6 man, to make room for Platoon commander 09:41 
+![image](https://github.com/user-attachments/assets/6a44ded3-625a-478b-b588-9a43e7f170a8)
+
+2022 VDV operat AK-47M, AK12 standard services rifles. low use of optics. Marksman rifle: SVDS. in BAT sq
+
+![image](https://github.com/user-attachments/assets/54c3c153-f87e-4caf-ab7a-4a123cfca015)
+
