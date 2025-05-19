@@ -1,3 +1,5 @@
+This is currently a place i drop random details i find about TO&E´s. I hope to do a pass to clean it up at some point
+
 > Always follow what is stated in the mission brefing. This is simply an overview to attempt to standardise it accros all mission makers.
 
 https://www.battleorder.org/military-organization
@@ -92,3 +94,6 @@ Sources: Went through old missions from SRV1 and this was the general standard. 
 -- Sunray Minor - Second-in-command
 ```
 Soruces: I made them up
+
+# Russian
+https://www.youtube.com/watch?v=vD6jo_CnSPw
