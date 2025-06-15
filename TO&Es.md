@@ -1,5 +1,7 @@
 This is currently a place i drop random details i find about TO&E´s. I hope to do a pass to clean it up at some point
 
+
+https://www.battleorder.org/post/21st-century-usmc
 > Always follow what is stated in the mission brefing. This is simply an overview to attempt to standardise it accros all mission makers.
 
 https://www.battleorder.org/military-organization
