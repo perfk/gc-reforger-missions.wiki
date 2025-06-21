@@ -110,3 +110,11 @@ Note the last sq would only have 6 man, to make room for Platoon commander 09:41
 
 ![image](https://github.com/user-attachments/assets/54c3c153-f87e-4caf-ab7a-4a123cfca015)
 
+https://apps.dtic.mil/sti/tr/pdf/ADB297807.pdf
+[ADB297807.pdf](https://github.com/user-attachments/files/20850146/ADB297807.pdf)
+
+![image](https://github.com/user-attachments/assets/a22a1804-a5ea-4e5d-b750-3575aa79b47e)
+![image](https://github.com/user-attachments/assets/f3ca3295-d7da-4897-814a-d072c95c45cc)
+![image](https://github.com/user-attachments/assets/6c331635-7a57-4090-8d86-888fe5cbeff5)
+
+
