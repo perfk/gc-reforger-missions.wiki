@@ -1,0 +1,32 @@
+
+
+EditableMarker.et
+![image](https://github.com/user-attachments/assets/5e8853bc-ab2f-4864-b1fd-742772b649bf)
+Change Angle Y to 90
+
+Standard
+![image](https://github.com/user-attachments/assets/735df3a8-578e-4cdf-aaac-c5e794bf679c)
+
+Mouse over
+![image](https://github.com/user-attachments/assets/bc3c11dc-c408-43f4-8362-f02ad95a1903)
+
+
+Slotmarker.et
+Note these must be inside an "area.et" to function
+![image](https://github.com/user-attachments/assets/462895f7-e7e8-45aa-a549-19d7ec31d140)
+
+
+![image](https://github.com/user-attachments/assets/97a02356-25f9-4771-8e97-6b34239188a3)
+
+Zoomed out view - text disappears
+![image](https://github.com/user-attachments/assets/1e1f8f1d-522a-4c46-82c1-82c96a95ed6a)
+
+mousover for the left one. Custom does not have the extra text
+![image](https://github.com/user-attachments/assets/fcfa9258-708a-482d-8014-25c166a2c1db)
+
+
+![image](https://github.com/user-attachments/assets/25b770e4-81fd-4a77-9d74-a4b18155f292)
+![image](https://github.com/user-attachments/assets/37d88fd8-341a-4934-8f81-2de5a696ea4d)
+
+
+Tills framework Markers
