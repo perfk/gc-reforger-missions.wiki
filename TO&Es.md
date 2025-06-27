@@ -118,3 +118,7 @@ https://apps.dtic.mil/sti/tr/pdf/ADB297807.pdf
 ![image](https://github.com/user-attachments/assets/6c331635-7a57-4090-8d86-888fe5cbeff5)
 
 
+German stuff, Thanks Zumorc
+[NVA-Mot-Rifle-Company-CommsChannelsandRadios_1983.PDF](https://github.com/user-attachments/files/20943295/NVA-Mot-Rifle-Company-CommsChannelsandRadios_1983.PDF)
+[NVA-Mot-Rifle-Company-CommsTable_1983.PDF](https://github.com/user-attachments/files/20943296/NVA-Mot-Rifle-Company-CommsTable_1983.PDF)
+
