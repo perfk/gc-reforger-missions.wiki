@@ -13,7 +13,7 @@ METT-TC is a mnemonic used by the United States Army to help commanders remember
 <br/>
 <br/>
 
-[Page Name](wiki/Page-Name)
+[Page Name](wiki/METT‐TC#opord---operation-order)
 
 # METT-TC
 ## Mission
