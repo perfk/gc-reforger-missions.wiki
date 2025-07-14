@@ -8,12 +8,10 @@ It’s time to take command and start analyzing the situation…
 <img align="right" width="300" height="225" alt="dismounted" src="https://github.com/user-attachments/assets/cff5d6cd-4fc9-41c0-a189-8adaacd9b237" />
 
 
-METT-TC is a mnemonic used by the United States Army to help commanders remember and prioritize what to analyze during the planning phase of any operation. This site will take you through all 6 factors of METT-TC, and discuss them in detail. This site will also provide you with an abundance of other information such as troop leading procedures, land navigation skills, and operation order structure.
+METT-TC is a mnemonic used by the United States Army to help commanders remember and prioritize what to analyze during the planning phase of any operation. This site will take you through all 6 factors of METT-TC, and discuss them in detail. This site will also provide you with an abundance of other information such as troop leading procedures, land navigation skills, and [operation order](METT‐TC#opord---operation-order) structure.
 <br/>
 <br/>
 <br/>
-
-[Page Name](wiki/METT‐TC#opord---operation-order)
 
 # METT-TC
 ## Mission
