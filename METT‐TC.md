@@ -5,8 +5,15 @@
 
 # Commander’s Intent:
 It’s time to take command and start analyzing the situation…
+<img align="right" width="300" height="225" alt="dismounted" src="https://github.com/user-attachments/assets/cff5d6cd-4fc9-41c0-a189-8adaacd9b237" />
+
 
 METT-TC is a mnemonic used by the United States Army to help commanders remember and prioritize what to analyze during the planning phase of any operation. This site will take you through all 6 factors of METT-TC, and discuss them in detail. This site will also provide you with an abundance of other information such as troop leading procedures, land navigation skills, and operation order structure.
+<br/>
+<br/>
+<br/>
+
+[Page Name](wiki/Page-Name)
 
 # METT-TC
 ## Mission
@@ -108,29 +115,45 @@ Fill - A fill is a man-made feature that results from filling a low area, usuall
 
 # OPORD - Operation Order
 ## Situation
-A. Enemy Forces
-
-1. Enemy’s Composition, Disposition, Strength: (SALUTE) Size, Activity, Location, Unit, Time observed, Equipment
-2. Enemy’s Capabilities & Limitations: (DRAW-DG) Defend, Reinforce, Attack, Withdraw, Delay, Gas
-3. Enemy’s Most Likely Course Of Action (EMLCOA)
-
-B. Friendly Forces
-
-1. Higher’s Mission & Intent
-2. Adjacent Units
-
-a. North/South/East/West
-b. Same Echelon
-
-3. Supporting
-
-C. Attachments/Detachment
-
+1. Enemy Forces
+    - 1. Enemy’s Composition, Disposition, Strength: (SALUTE) Size, Activity, Location, Unit, Time observed, Equipment
+    - 2. Enemy’s Capabilities & Limitations: (DRAW-DG) Defend, Reinforce, Attack, Withdraw, Delay, Gas
+    - 3. Enemy’s Most Likely Course Of Action (EMLCOA)
+2. Friendly Forces
+    - 1. Higher’s Mission & Intent
+    - 2. Adjacent Units
+        - a. North/South/East/West
+        - b. Same Echelon
+    - 3. Supporting
+3. Attachments/Detachment
 
 ## Mission
+Who, What, Where, When, and (most importantly) Why?
 
 ## Execution
+1. Commander's Intent
+    - 1. Center of Gravity
+    - 2. Critical Vulnerability
+    - 3. Exploitation Plan
+    - 4. Desired Endstate
+2. Concept of the Operations
+    - 1. Scheme of Maneuver
+    - 2. Fire Support Plan
+3. Tasks
+4. Coordinating Instructions
 
 ## Sustainment
+(previously known as service support)
+
+A. Administration – “Bad Guys & Bandages”: EPW & Casevac Plans
+B. Logistics – “Beans, Bullets, & Batteries”: Chow, Ammo, Supply, Comms, Pyro, etc.
 
 ## Command & Control
+(previously known as command & signal)
+
+A. Signal
+- 1. Primary
+- 2. Secondary
+B. Command
+- 1. Location of Key Leaders
+- 2. Succession of Command
