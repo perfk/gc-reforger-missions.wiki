@@ -150,8 +150,9 @@ B. Logistics – “Beans, Bullets, & Batteries”: Chow, Ammo, Supply, Comms, P
 (previously known as command & signal)
 
 A. Signal
-- 1. Primary
-- 2. Secondary
+1. Primary
+2. Secondary
+
 B. Command
-- 1. Location of Key Leaders
-- 2. Succession of Command
+1. Location of Key Leaders
+2. Succession of Command
