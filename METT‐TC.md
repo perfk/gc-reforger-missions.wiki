@@ -8,7 +8,7 @@ It’s time to take command and start analyzing the situation…
 <img align="right" width="300" height="225" alt="dismounted" src="https://github.com/user-attachments/assets/cff5d6cd-4fc9-41c0-a189-8adaacd9b237" />
 
 
-METT-TC is a mnemonic used by the United States Army to help commanders remember and prioritize what to analyze during the planning phase of any operation. This site will take you through all 6 factors of METT-TC, and discuss them in detail. This site will also provide you with an abundance of other information such as troop leading procedures, land navigation skills, and [operation order](METT‐TC#opord---operation-order) structure.
+METT-TC is a mnemonic used by the United States Army to help commanders remember and prioritize what to analyze during the planning phase of any operation. This site will take you through all 6 factors of [METT-TC](METT‐TC#mett-tc), and discuss them in detail. This site will also provide you with an abundance of other information such as [troop leading procedures](METT‐TC#troop-leading-procedures), [land navigation](METT‐TC#land-navigation) skills, and [operation order](METT‐TC#opord---operation-order) structure.
 <br/>
 <br/>
 <br/>
@@ -86,7 +86,7 @@ These continue until your mission ends, when you receive a fragmentary order, or
 
 Steps 1 and 2 are completed in order, but steps 3-7 are not required to follow that sequence. Step 8 should be done throughout the whole process. Many of the steps can be completed at the same time. While in combat, you may not have enough time to go into much detail with each step, but the procedure must still be used to make sure nothing was left out. Your plan may adjust as new information is gained.
 
-# Land Nav
+# Land Navigation
 ## Terrain Features
 ### Major Terrain Features
 Hill - A hill is an area of high ground. From a hilltop, the ground slopes down in all directions. A map shows a hill by contour lines forming concentric circles. The inside of the smallest closed circle is the hilltop.
