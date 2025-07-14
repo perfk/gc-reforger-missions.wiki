@@ -109,15 +109,21 @@ Fill - A fill is a man-made feature that results from filling a low area, usuall
 # OPORD - Operation Order
 ## Situation
 A. Enemy Forces
+
 1. Enemy’s Composition, Disposition, Strength: (SALUTE) Size, Activity, Location, Unit, Time observed, Equipment
 2. Enemy’s Capabilities & Limitations: (DRAW-DG) Defend, Reinforce, Attack, Withdraw, Delay, Gas
 3. Enemy’s Most Likely Course Of Action (EMLCOA)
+
 B. Friendly Forces
+
 1. Higher’s Mission & Intent
 2. Adjacent Units
+
 a. North/South/East/West
 b. Same Echelon
+
 3. Supporting
+
 C. Attachments/Detachment
 
 
