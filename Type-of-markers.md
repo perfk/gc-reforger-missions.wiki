@@ -30,3 +30,16 @@ mousover for the left one. Custom does not have the extra text
 
 
 Tills framework Markers
+
+
+
+Custom Image
+Add a EditableMarker.et
+Drag your JPG into your worlds mission folder, it will ask you something say yes.
+<img width="692" height="498" alt="image" src="https://github.com/user-attachments/assets/c1b59a1f-0c3e-422a-8cef-7b8f90bf7458" />
+
+The edds will be what you add to "image set" and "image glow"
+
+<img width="1562" height="829" alt="image" src="https://github.com/user-attachments/assets/d8908807-a241-493d-b4b7-e2764cd36851" />
+
+
