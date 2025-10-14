@@ -37,6 +37,7 @@ Custom Image
 Add a EditableMarker.et
 Drag your JPG into your worlds mission folder, it will ask you something say yes.
 <img width="692" height="498" alt="image" src="https://github.com/user-attachments/assets/c1b59a1f-0c3e-422a-8cef-7b8f90bf7458" />
+<img width="446" height="138" alt="image" src="https://github.com/user-attachments/assets/7c7a5d21-c2ea-4048-8e5e-302879364108" />
 
 The edds will be what you add to "image set" and "image glow"
 
