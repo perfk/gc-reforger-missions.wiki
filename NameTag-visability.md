@@ -14,7 +14,9 @@ Civ is friendly to all
 
 As seen here, Civ is friendly to both US and RUS, so they can see the names of both.
 And RUS is not friendly to US, so they can't se their nametag and vice versa
-<img width="580" height="318" alt="image" src="https://github.com/user-attachments/assets/4cf868a9-6ab7-49e4-8bfd-608ac9991833" />
+
+[<img width="580" height="318" alt="image" src="https://github.com/user-attachments/assets/4cf868a9-6ab7-49e4-8bfd-608ac9991833" />](https://github.com/user-attachments/assets/4cf868a9-6ab7-49e4-8bfd-608ac9991833)
+
 
 _Quick note, this also handles how AI react, if we removed US from the CIV friendly faction list, and added CIV to the US list. US would see CIV as friendly, but the CIV AI would still be afraid of the US and run away._
 
