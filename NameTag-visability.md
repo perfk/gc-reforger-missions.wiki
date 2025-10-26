@@ -27,7 +27,7 @@ Nametags can be completly turned off by unticking this:
 [<img width="707" height="424" alt="image" src="https://github.com/user-attachments/assets/4fa4ffd8-9250-4d44-b9ef-a9ebad5dc41e" />](https://github.com/user-attachments/assets/4fa4ffd8-9250-4d44-b9ef-a9ebad5dc41e)
 
 # TagComponent
-The Charather prefab will most likely have a TagComponent, here the tag can be turned off. The unit can still see Nametags, but no one can see the units Nametag. _Remember if you go down this route, that you most likely need to make a inherited Charather prefab._
+The character prefab will most likely have a TagComponent, here the tag can be turned off. The unit can still see Nametags, but no one can see the units Nametag. _Remember if you go down this route, that you most likely need to make a inherited Charather prefab._
 
 [<img width="697" height="441" alt="image" src="https://github.com/user-attachments/assets/e4c21148-9eb5-4bba-b30e-67acc74d086e" />](https://github.com/user-attachments/assets/e4c21148-9eb5-4bba-b30e-67acc74d086e)
 
