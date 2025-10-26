@@ -7,7 +7,7 @@ Nametags are by default showed to any faction that is friendly to your unit.
 Default faction manager.
 
 Civ is friendly to all
-<img width="1388" height="1080" alt="image" src="https://github.com/user-attachments/assets/8266f322-41b8-496b-bbaa-b915cd02b35d" />
+<img width="1321" height="1050" alt="image" src="https://github.com/user-attachments/assets/bac5978e-9c86-4531-ac33-59401b15a96f" />
 
 
 <img width="833" height="300" alt="image" src="https://github.com/user-attachments/assets/cbac963b-71cc-494e-9487-af9430b17697" />
