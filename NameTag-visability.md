@@ -41,5 +41,6 @@ The character prefab will most likely have a TagComponent, here the tag can be t
 
 # SCR_NametagConfigComponent
 The nuclear option seems to be just turn of nametags for everything. That can bone in the SCR_NametagConfigComponent in the PS_GameMode_Lobby
+
 [<img width="698" height="247" alt="image" src="https://github.com/user-attachments/assets/c06128a4-0f14-4473-907f-1e07f4f148a1" />](https://github.com/user-attachments/assets/c06128a4-0f14-4473-907f-1e07f4f148a1)
 
