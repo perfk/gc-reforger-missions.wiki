@@ -2,10 +2,11 @@ Nametags are by default showed to any faction that is friendly to your unit.
 
 **_Note that i have not tested this on a live server only through peer tools._**
 
-Seems like we have 3 options
+Seems like we have 4 options when it come
 * Faction Manager
-* 
-
+* PS_GameMode_Lobby
+* TagComponent
+* SCR_NametagConfigComponent
 
 # Faction Manager
 [<img width="415" height="264" alt="image" src="https://github.com/user-attachments/assets/333d8600-1f19-4bf1-8ae9-79980b59fd8b" />](https://github.com/user-attachments/assets/333d8600-1f19-4bf1-8ae9-79980b59fd8b)
