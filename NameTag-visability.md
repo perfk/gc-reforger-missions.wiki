@@ -4,6 +4,7 @@ Nametags are by default showed to any faction that is friendly to your unit.
 
 # Faction Manager
 <img width="415" height="264" alt="image" src="https://github.com/user-attachments/assets/333d8600-1f19-4bf1-8ae9-79980b59fd8b" />
+
 Default faction manager.
 
 Civ is friendly to all
