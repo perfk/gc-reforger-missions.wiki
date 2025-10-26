@@ -2,6 +2,11 @@ Nametags are by default showed to any faction that is friendly to your unit.
 
 **_Note that i have not tested this on a live server only through peer tools._**
 
+Seems like we have 3 options
+* Faction Manager
+* 
+
+
 # Faction Manager
 [<img width="415" height="264" alt="image" src="https://github.com/user-attachments/assets/333d8600-1f19-4bf1-8ae9-79980b59fd8b" />](https://github.com/user-attachments/assets/333d8600-1f19-4bf1-8ae9-79980b59fd8b)
 
@@ -33,4 +38,7 @@ The character prefab will most likely have a TagComponent, here the tag can be t
 
 [<img width="973" height="301" alt="image" src="https://github.com/user-attachments/assets/009821fa-4fa1-4833-9b65-e58a51ca02b9" />](https://github.com/user-attachments/assets/009821fa-4fa1-4833-9b65-e58a51ca02b9)
 
+# SCR_NametagConfigComponent
+The nuclear option seems to be just turn of nametags for everything. That can bone in the SCR_NametagConfigComponent in the PS_GameMode_Lobby
+[<img width="698" height="247" alt="image" src="https://github.com/user-attachments/assets/c06128a4-0f14-4473-907f-1e07f4f148a1" />](https://github.com/user-attachments/assets/c06128a4-0f14-4473-907f-1e07f4f148a1)
 
