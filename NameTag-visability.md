@@ -27,6 +27,6 @@ The Charather prefab will most likely have a TagComponent, here the tag can be t
 
 <img width="697" height="441" alt="image" src="https://github.com/user-attachments/assets/e4c21148-9eb5-4bba-b30e-67acc74d086e" />
 
-<img width="1946" height="603" alt="image" src="https://github.com/user-attachments/assets/009821fa-4fa1-4833-9b65-e58a51ca02b9" />
+<img width="973" height="301" alt="image" src="https://github.com/user-attachments/assets/009821fa-4fa1-4833-9b65-e58a51ca02b9" />
 
 
