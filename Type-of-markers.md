@@ -44,6 +44,23 @@ The `.edds` file path is what you add to "Image Set" and "Image Glow" in the mar
 
 ![image](https://github.com/user-attachments/assets/d8908807-a241-493d-b4b7-e2764cd36851)
 
+
+### Map overlay - Map Lines
+
+TILW_MapShape.et, This can make lines and overlay an area.
+
+1. Grab TILW_MapShape.et from the Resource Browser and place it where you want one of the corners of the overlay
+2. Select the Vector Entity Tool (hotkey "V") and Shift click where you placed the MapShape.et (it's not important that it's 100% on top, it just makes it easier to move it around if needed)
+3. Now Shift click where you want the map overlay spline to be. It can has as many points as you want.
+
+<img width="689" height="695" alt="image" src="https://github.com/user-attachments/assets/3835463b-4509-4097-87c9-e91b65d77575" />
+
+<img width="971" height="410" alt="image" src="https://github.com/user-attachments/assets/d5e1ea1f-ca77-4f03-a094-6cfa98d137b7" />
+
+<img width="361" height="399" alt="image" src="https://github.com/user-attachments/assets/16aa217f-64ad-429e-84e8-6c70201a51f5" />
+
+
+
 ---
 
 ## `SCR_MapDescriptorComponent`
@@ -60,17 +77,4 @@ Option 2 - Create a `GenericEntity` and add the `SCR_MapDescriptorComponent` to 
 
 ![image](https://github.com/user-attachments/assets/ec977272-e795-4b9d-afad-810f652bcf75)
 
-## Map overlay - Map Lines
-
-TILW_MapShape.et, This can make lines and overlay an area.
-
-1. Grab TILW_MapShape.et from the Resource Browser and place it where you want one of the corners of the overlay
-2. Select the Vector Entity Tool (hotkey "V") and Shift click where you placed the MapShape.et (it's not important that it's 100% on top, it just makes it easier to move it around if needed)
-3. Now Shift click where you want the map overlay spline to be. It can has as many points as you want.
-
-<img width="689" height="695" alt="image" src="https://github.com/user-attachments/assets/3835463b-4509-4097-87c9-e91b65d77575" />
-
-<img width="971" height="410" alt="image" src="https://github.com/user-attachments/assets/d5e1ea1f-ca77-4f03-a094-6cfa98d137b7" />
-
-<img width="361" height="399" alt="image" src="https://github.com/user-attachments/assets/16aa217f-64ad-429e-84e8-6c70201a51f5" />
 
