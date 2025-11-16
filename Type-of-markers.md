@@ -32,7 +32,6 @@ mousover for the left one. Custom does not have the extra text
 Tills framework Markers
 
 
-
 Custom Image
 Add a EditableMarker.et
 Drag your JPG into your worlds mission folder, it will ask you something say yes.
@@ -42,5 +41,22 @@ Drag your JPG into your worlds mission folder, it will ask you something say yes
 The edds will be what you add to "image set" and "image glow"
 
 <img width="1562" height="829" alt="image" src="https://github.com/user-attachments/assets/d8908807-a241-493d-b4b7-e2764cd36851" />
+
+
+# SCR_MapDescriptorComponent
+
+<img width="574" height="509" alt="image" src="https://github.com/user-attachments/assets/25029b53-ebe4-4fd4-814d-92fd137311b7" />
+
+At +1 zoom, Name Generic, Name Hill and Name Water Minor disappears
+
+This one can be done in two ways.
+- Find any of the many map markers and just copy it.
+- Create a GenericEntity and add the SCR_MapDescriptorComponent to it.
+
+<img width="947" height="391" alt="image" src="https://github.com/user-attachments/assets/ec977272-e795-4b9d-afad-810f652bcf75" />
+
+
+
+
 
 
