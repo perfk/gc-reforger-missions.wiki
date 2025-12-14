@@ -20,3 +20,7 @@ The labels are taken from the `RHS_Content_01/Assets/Vehicles/SharedMaterials/de
 As of writen this guide the current labels are these
 
 <img width="630" height="420" alt="image" src="https://github.com/user-attachments/assets/ed4ee1a2-22c8-486f-a424-6bd5b96d375a" />
+
+
+
+For more on numbering read https://github.com/Global-Conflicts-ArmA/gc-reforger-missions/wiki/Vehicle-Numbering
