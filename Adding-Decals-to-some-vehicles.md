@@ -1,5 +1,7 @@
 <img width="2099" height="444" alt="image" src="https://github.com/user-attachments/assets/d20691b4-bcd4-4903-9332-8a48b9b19a65" />
 
+<hr>
+
 Only vehicles with the *RHS_GroupMaterialController* component can use this guide. It seems that some other mod makers are also using the RHS component.
 
 <hr>
