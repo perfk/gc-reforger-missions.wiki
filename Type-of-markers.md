@@ -78,3 +78,6 @@ Option 2 - Create a `GenericEntity` and add the `SCR_MapDescriptorComponent` to 
 ![image](https://github.com/user-attachments/assets/ec977272-e795-4b9d-afad-810f652bcf75)
 
 
+
+Type of markers you could put on your map
+FLET - Forward Line of Enemy Troops (This will make it clear when players will encounter enemies)
