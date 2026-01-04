@@ -80,5 +80,5 @@ Option 2 - Create a `GenericEntity` and add the `SCR_MapDescriptorComponent` to 
 
 
 Type of markers you could put on your map
-FLET - Forward Line of Enemy Troops (This will make it clear when players will encounter enemies)
-FLOT - Forward Line of Own Troops (Can be used if you want to make it clear an area is safe to travel through)
+- FLET - Forward Line of Enemy Troops (This will make it clear when players will encounter enemies)
+- FLOT - Forward Line of Own Troops (Can be used if you want to make it clear an area is safe to travel through)
