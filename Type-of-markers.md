@@ -31,6 +31,8 @@ This marker type is for editable map markers.
 ## Tills Framework Markers
 
 ### Custom Image
+- Make sure you read https://github.com/Global-Conflicts-ArmA/gc-reforger-missions/wiki/Mission-guidelines#images before adding images to your mission
+
 1.  Add an `EditableMarker.et`.
 2.  Drag your JPG into your world's mission folder. It will ask you something; say yes.
 
