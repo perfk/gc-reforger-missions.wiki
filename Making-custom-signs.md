@@ -6,6 +6,7 @@
 2. **Create your design:** Open your favorite image editor (e.g., [Photopea](https://www.photopea.com/)). Add your custom graphics to the **top part** of the image, leaving the bottom part alone. ([See an example here](https://github.com/user-attachments/assets/58662976-2700-41aa-a932-cef7905a13d2)).
 3. **Save your file:** Make sure your image is exported and saved as a `.JPG`.
 4. **Import to your project:** Open the Arma Reforger editor. Navigate to `GlobalConflictsMissions\worlds\{yourname}` and create an `Assets` folder (it is highly recommended to also add a `Signs` subfolder inside it to stay organized). Drag your `.JPG` into this folder; the editor will automatically generate a `.edds` file with the exact same name.
+   * Remember to reimport the .edds by opening the file. click "Import Settings" Change **Color Space** to `ToSRGB`. And click **Reimport resource (PC)**
 5. **Place the base sign:** Locate `SignLarge_01_base.et` (found under `ArmaReforger > Prefabs > Structures > Signs > Large`) and place it in your world.
 6. **Find the material file:** Open the sign's properties. Navigate to **MeshObject** > **Materials**, then click the magnifying glass icon to locate `SignLarge_01.emat`.
 7. **Duplicate and edit the material:** * Duplicate this `.emat` file into `GlobalConflictsMissions`, then move it to the `Signs` folder you created in Step 4. (Tip: Name the material file the same as your `.JPG`).
