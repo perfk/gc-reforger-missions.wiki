@@ -8,6 +8,7 @@ If a mission does not have a Scenario ID on https://reforger.armaplatform.com/wo
 The Scenario ID comes from the .conf file in `gc-reforger-missions\Missions\{Author}\{MissionName}.conf`
 
 To Fix:
+
 Right click and select `Register`. (If you don't have the Register option, then it's something completely different.)
 `RESOURCES    : Resource file successfully registered (C:/Users/Perfk/Documents/GitHub/gc-reforger-missions/Missions/Perfk/NagalamTrafficJam.conf)`
 
