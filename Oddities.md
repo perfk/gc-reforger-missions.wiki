@@ -12,4 +12,10 @@ To Fix:
 Right click and select `Register`. (If you don't have the Register option, then it's something completely different.)
 `RESOURCES    : Resource file successfully registered (C:/Users/Perfk/Documents/GitHub/gc-reforger-missions/Missions/Perfk/NagalamTrafficJam.conf)`
 
+Another sign that it worked is that the .meta file will have been updated
+
+<img width="585" height="107" alt="image" src="https://github.com/user-attachments/assets/9ca36054-5193-4d8e-97f9-bfeda5ea4ca5" />
+
+
+
 Once merged with GC, and missions have been pushed, your missions should now have a Scenario ID again
